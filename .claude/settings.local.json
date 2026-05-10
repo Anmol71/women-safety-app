@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//mnt/c/Users/AnmolSharma/OneDrive - Paktolus/Anmol_Sharma/Practice/Personal/**)",
+      "Bash(pnpm --version)",
+      "Read(//mnt/c/Users/**)",
+      "Read(//mnt/**)",
+      "PowerShell(cmd /c \"where pnpm 2>&1\")",
+      "PowerShell(cmd /c \"where node && where npm && node -e \"\"const {execSync}=require\\('child_process'\\);try{console.log\\(execSync\\('pnpm --version'\\).toString\\(\\)\\)}catch\\(e\\){console.log\\('pnpm not found via exec'\\)}\"\" 2>&1\")",
+      "PowerShell(cmd /c \"corepack enable 2>&1 && corepack prepare pnpm@10.18.3 --activate 2>&1\")",
+      "Bash(cmd /c \"pnpm tsc --noEmit 2>&1\")"
+    ]
+  }
+}

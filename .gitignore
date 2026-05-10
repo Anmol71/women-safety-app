@@ -1,0 +1,104 @@
+# ========================
+# Secrets & Environment
+# ========================
+.env
+.env.*
+!.env.example
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+
+# ========================
+# Dependencies
+# ========================
+node_modules/
+frontend/node_modules/
+
+# ========================
+# Build output
+# ========================
+dist/
+build/
+frontend/dist/
+frontend/build/
+
+# ========================
+# TypeScript incremental build
+# ========================
+*.tsbuildinfo
+*.js.map
+
+# ========================
+# User-uploaded files (profile photos, etc.)
+# ========================
+uploads/*
+!uploads/.gitkeep
+
+# ========================
+# Logs
+# ========================
+logs/
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# ========================
+# Test & Coverage
+# ========================
+coverage/
+.nyc_output/
+
+# ========================
+# OS generated files
+# ========================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ========================
+# IDEs & Editors
+# ========================
+.idea/
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+*.swp
+*.swo
+
+# VSCode (keep shared settings, ignore personal)
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# ========================
+# Runtime & Process
+# ========================
+pids/
+*.pid
+*.seed
+*.pid.lock
+.temp/
+.tmp/
+
+# ========================
+# Docker secrets (if any)
+# ========================
+docker-compose.override.yml
+
+# ========================
+# Diagnostic reports
+# ========================
+report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
